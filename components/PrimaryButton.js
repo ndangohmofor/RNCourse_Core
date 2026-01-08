@@ -7,7 +7,11 @@ const PrimaryButton = ({ children }) => {
   return (
     <View style={styles.buttonOutterContainer}>
       <Pressable
-        style={styles.buttonInnerContainer}
+        style={({ pressed }) =>
+          pressed
+            ? [styles.buttonInnerContainer, styles.pressed]
+            : styles.buttonInnerContainer
+        }
         onPress={pressedHandler}
         android_ripple={{ color: "#640233" }}
       >
