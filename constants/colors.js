@@ -4,6 +4,8 @@ const Colors = {
   primary700: "#4e0329",
   primary800: "#3b021f",
   accent500: "#ddb52f",
+  accent400: "#f4d004",
+  accent100: "#fee7ba",
 };
 
 export default Colors;
