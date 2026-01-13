@@ -1,8 +1,9 @@
 import { useState } from "react";
-import { StyleSheet, ImageBackground, SafeAreaViewBase } from "react-native";
+import { StyleSheet, ImageBackground } from "react-native";
 import StartGameScreen from "./screens/StartGameScreen";
 import GameScreen from "./screens/GameScreen";
 import { LinearGradient } from "expo-linear-gradient";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function App() {
   const [userNumber, setUserNumber] = useState();
@@ -25,7 +26,7 @@ export default function App() {
         style={styles.rootScreen}
         imageStyle={styles.backgroundImage}
       >
-        <SafeAreaViewBase style={styles.rootScreen}>{screen}</SafeAreaViewBase>
+        <SafeAreaView style={styles.rootScreen}>{screen}</SafeAreaView>
       </ImageBackground>
     </LinearGradient>
   );
