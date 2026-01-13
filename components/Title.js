@@ -12,11 +12,17 @@ const Title = ({ title }) => {
 const styles = StyleSheet.create({
   titleContainer: {
     alignItems: "center",
-    padding: 16,
+    padding: 24,
   },
   title: {
     fontSize: 24,
     fontWeight: "bold",
+    color: "#ddb52f",
+    marginVertical: 24,
+    textAlign: "center",
+    borderWidth: 2,
+    borderColor: "#ddb52f",
+    padding: 12,
   },
 });
 
