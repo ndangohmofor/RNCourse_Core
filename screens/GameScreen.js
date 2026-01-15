@@ -2,6 +2,7 @@ import { useState } from "react";
 import { View, Text, StyleSheet } from "react-native";
 import Title from "../components/ui/Title";
 import Colors from "../constants/colors";
+import NumberContainer from "../components/game/NumberContainer";
 
 function generateRandomBetween(min, max, exclude) {
   const rndNum = Math.floor(Math.random() * (max - min)) + min;
@@ -20,7 +21,7 @@ const GameScreen = ({ userNumber }) => {
   return (
     <View style={styles.screen}>
       <Title title="Opponent's Guess" />
-      {/* GUESS */}
+      <NumberContainer>{currentGuess}</NumberContainer>
       <View>
         <Text>Higher or Lower?</Text>
         {/* + - */}
